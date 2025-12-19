@@ -8,9 +8,9 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:848691338471:android:ea1ab93b2a04d69c8b1642",
+        "mobilesdk_app_id": "1:848691338471:android:1c3c7320edb079ec8b1642",
         "android_client_info": {
-          "package_name": "com.politicasocial.mobile"
+          "package_name": "com.bigteam.mobile"
         }
       },
       "oauth_client": [
@@ -34,7 +34,7 @@
           ]
         }
       }
-    }  
+    }
   ],
   "configuration_version": "1"
 }

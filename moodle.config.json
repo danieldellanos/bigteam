@@ -1,6 +1,6 @@
 {
-    "app_id": "com.politicasocial.mobile",
-    "appname": "Política Social Xunta",
+    "app_id": "com.bigteam.mobile",
+    "appname": "BiG",
     "versioncode": 50200,
     "versionname": "5.0.2",
     "cache_update_frequency_usually": 420000,
@@ -75,11 +75,11 @@
         "medium": 110,
         "high": 120
     },
-    "customurlscheme": "politicasocial",
+    "customurlscheme": "bigteam",
     "sites": [
         {
-            "url": "https://campuspoliticasocial.bigteam.es",
-            "name": "CAMPUS POLÍTICA SOCIAL",
+            "url": "https://virtual.bigteam.es",
+            "name": "BiGTEAM",
             "staging": false
         }
     ],
@@ -87,8 +87,8 @@
     "sitefindersettings": {},
     "onlyallowlistedsites": true,
     "forcedefaultlanguage": true,
-    "privacypolicy": "https://politicasocial.xunta.gal/gl/aviso-legal",
-    "notificoncolor": "#007BC4",
+    "privacypolicy": "https://bigteam.es/index.php/politica-de-privacidad/",
+    "notificoncolor": "#cb3d4d",
     "enableanalytics": false,
     "enableonboarding": true,
     "forceColorScheme": "",
@@ -96,8 +96,8 @@
     "showTopLogo": "hidden",
     "ioswebviewscheme": "moodleappfs",
     "appstores": {
-        "android": "com.politicasocial.mobile",
-        "ios": "id1621311315"
+        "android": "com.bigteam.mobile",
+        "ios": "id1560150296"
     },
     "wsrequestqueuelimit": 10,
     "wsrequestqueuedelay": 100,

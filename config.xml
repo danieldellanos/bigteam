@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
-<widget android-versionCode="50200" id="com.politicasocial.mobile" ios-CFBundleVersion="5.0.2.1" version="5.0.2" versionCode="50200" xmlns="http://www.w3.org/ns/widgets" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:cdv="http://cordova.apache.org/ns/1.0">
-    <name>Política Social</name>
-    <description>Polítical Social Xunta App</description>
+<widget android-versionCode="50200" id="com.bigteam.mobile" ios-CFBundleVersion="5.0.2.1" version="5.0.2" versionCode="50200" xmlns="http://www.w3.org/ns/widgets" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>BiG</name>
+    <description>BiG App</description>
     <author email="info@itoptraining.com" href="http://moodle.com">iTopTraining Mobile team</author>
     <content src="index.html" />
     <access origin="*" />
